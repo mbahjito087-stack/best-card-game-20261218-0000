@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aetherfall — Duel of the Five Lanterns</title>
+<link rel="stylesheet" href="css/table.css">
+<link rel="stylesheet" href="css/cards.css">
+</head>
+<body>
+<div id="stage">
+  <div id="sky"></div>
+  <div id="stars"></div>
+  <div id="lanterns"></div>
+  <div id="felt"></div>
+  <div id="felt-ring"></div>
+
+  <header id="topbar">
+    <div class="brand">AETHERFALL <span>Duel of the Five Lanterns</span></div>
+    <div id="duel-track" aria-label="Duel progress"></div>
+    <div class="top-actions">
+      <button id="help-btn" type="button">? How to play</button>
+      <button id="sound-btn" type="button">Sound: on</button>
+      <button id="restart-btn" type="button">Restart</button>
+    </div>
+  </header>
+
+  <section id="foe-zone">
+    <div id="foe-hand" aria-label="Opponent hand"></div>
+    <div id="foe-portrait"></div>
+    <div id="foe-plate"></div>
+    <div id="intent"></div>
+    <div id="taunt"></div>
+  </section>
+
+  <section id="arena">
+    <div id="played-slot"></div>
+    <div id="resonance"></div>
+    <div id="log"></div>
+  </section>
+
+  <aside id="deck-pile" class="pile"></aside>
+  <aside id="discard-pile" class="pile"></aside>
+
+  <section id="hero-zone">
+    <div id="hero-plate"></div>
+    <div id="energy"></div>
+    <button id="end-turn" type="button">END TURN<kbd>Enter</kbd></button>
+  </section>
+
+  <nav id="hand" aria-label="Your hand"></nav>
+  <div id="fx-layer"></div>
+  <div id="overlay"></div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
